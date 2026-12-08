@@ -1,0 +1,1 @@
+﻿<?php echo 'builder ready'; ?>
